@@ -1,4 +1,4 @@
-First note: for best TDoA results, you should always record the entire waveform, the idea is to type the correct frequency in the GUI, depending on the signal waveform, this means that you must type the frequency "center" and choose the right bandwidth accordingly.
+### First Note: for best TDoA results, you should always record the entire waveform, the idea is to type the correct frequency in the GUI, depending on the signal waveform, this means that you must type the frequency "center" and choose the right bandwidth accordingly.
 ![IQ recording spectrogram sample](https://i.imgur.com/e2rBkp4.png)
 
 ## Regular TDoA runs (from 3 to 6 simultaneous KiwiSDR):
@@ -8,8 +8,7 @@ First note: for best TDoA results, you should always record the entire waveform,
 3. Choose from the top bar menu a specific bandwidth for the IQ recordings if necessary (default is in config file)
 4. Choose KiwiSDR nodes by Left-Mouse click on and select "Add:" command to add them to the list
 5. You can remove undesired nodes from the list using the "Remove:" command
-6. Hold Right-Mouse button to set the TDoA computed map geographical boundaries
-   or select one of the presets from the top bar menu, you can cancel by drawing again by hand
+6. Hold Right-Mouse button to set the TDoA computed map geographical boundaries or select one of the presets from the top bar menu, you can cancel by drawing again by hand
 7. Type some text in the bottom left box to search for a city or TX site to display on final TDoA map (if needed)
 8. Click Start Recording button and wait for some seconds (Recorded IQ files size are displayed in the right window)
 9. Click Start TDoA button and WAIT until the TDoA process stops by itself (it may take some CPU process time!)
@@ -45,8 +44,7 @@ You can choose to start automatically IQ recordings when 2G ALE is detected in S
 3. In directTDoA now set the IP and port of the Sorcerer server using the "TCP settings" top bar menu
 4. Choose the duration of the IQ recordings using the same menu, consider a value of more than 10 seconds
 5. Tune a frequency of your choice in your receiver and adjust the frequency you type in directTDoA accordingly.
-6. Choose between regular or ultimate mode to set more than 3 nodes to record, then click the "sorcerer TCP client" 
-checkbox and let the job running alone itself. (checkbox is grayed if no freq typed and less than 3 nodes selected)
+6. Choose between regular or ultimate mode to set more than 3 nodes to record, then click the "sorcerer TCP client" checkbox and let the job running alone itself. (checkbox is grayed if no freq typed and less than 3 nodes selected)
 
 When 2G ALE waveform is detected in Sorcerer, directTDoA will automatically start recording on selected nodes for your choosed duration, in seconds. Then the IQ files will be saved and a file containing (full or partial) 2G ALE IDs and "CALL/CLOSING/SOUNDING" details will be created in same dir in order to keep a trace of what has been recorded.
 
