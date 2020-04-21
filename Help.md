@@ -44,13 +44,15 @@ You can choose to start automatically IQ recordings when 2G ALE is detected in S
 3. In directTDoA now set the IP and port of the Sorcerer server using the "TCP settings" top bar menu
 4. Choose the duration of the IQ recordings using the same menu, consider a value of more than 10 seconds
 5. Tune a frequency of your choice in your receiver and adjust the frequency you type in directTDoA accordingly.
-6. Choose between regular or ultimate mode to set more than 3 nodes to record, then click the "sorcerer TCP client" checkbox and let the job running alone itself. (checkbox is grayed if no freq typed and less than 3 nodes selected)
+6. Choose between regular or ultimate mode to set more than 6 nodes to record, then click the "sorcerer TCP client" checkbox and let the job running alone itself. (checkbox is grayed if no freq typed and less than 3 nodes selected)
 
 When 2G ALE waveform is detected in Sorcerer, directTDoA will automatically start recording on selected nodes for your choosed duration, in seconds. Then the IQ files will be saved and a file containing (full or partial) 2G ALE IDs and "CALL/CLOSING/SOUNDING" details will be created in same dir in order to keep a trace of what has been recorded.
 
 > Important note: Sorcerer TCP server is **only listening to 127.0.0.1**, that means you'll be unable to connect to a remote computer running the decoding software from a **remote machine** unless you do some network port forwarding. On the Windows machine I use to run Sorcerer software here I'm using **trivial_portforward** micro-software to do this stuff.
 
-usage: `trivial_portforward.exe outside-port 127.0.0.1 sorcerer-TCP-server-port`
+usage: `trivial_portforward.exe outside-port 127.0.0.1 sorcerer-TCP-server-port` on the machine running Sorcerer
+
+![example of configuration with a directTDoA executed remotely](https://i.imgur.com/e7dpXSh.png)
 
 ## plot_iq.py
 * Removes GNSS data from the IQ files, create a visual spectrogram of each ones and merge all in a single PDF file
