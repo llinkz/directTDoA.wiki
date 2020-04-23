@@ -1,4 +1,5 @@
-### First Note: for best TDoA results, you should always record the entire waveform, the idea is to type the correct frequency in the GUI, depending on the signal waveform, this means that you must type the frequency "center" and choose the right bandwidth accordingly.
+### First Note: for best TDoA results, you should always record the entire waveform, the idea is to enter a different frequency in the GUI, depending on the signal waveform, this means that you must type the frequency "center" of the waveform and choose the right bandwidth accordingly.
+## Most of the time: IQ bandwidth 4000Hz and (target frequency + 2 kHz) is OK
 ![IQ recording spectrogram sample](https://i.imgur.com/e2rBkp4.png)
 
 ## Regular TDoA runs (from 3 to 6 simultaneous KiwiSDR):
