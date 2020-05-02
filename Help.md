@@ -11,7 +11,7 @@
 5. You can remove undesired nodes from the list using the "Remove:" command
 6. Hold Right-Mouse button to set the TDoA computed map geographical boundaries or select one of the presets from the top bar menu, you can cancel by drawing again by hand
 7. Type some text in the bottom left box to search for a city or TX site to display on final TDoA map (if needed)
-8. Click Start Recording button and wait for some seconds (Recorded IQ files size are displayed in the right window)
+8. Click Start Recording button and wait until the file sizes are at least 300 kB each (Recorded IQ files size are displayed in the right window)
 9. Click Start TDoA button and WAIT until the TDoA process stops by itself (it may take some CPU process time!)
 10. Calculated TDoA map is automatically displayed as 'Figure1' ghostscript pop-up window and will close by itself
 11. A PDF file will be created automatically too, it takes time, so wait for the final pop-up window
@@ -28,8 +28,8 @@
 2. Hold Right-Mouse button to drag a selection box and get a node listing of KiwiSDRs found within the area
 3. Enter the FREQUENCY, between 0 and 30000 (kHz)
 4. Choose from the top bar menu a specific bandwidth for the IQ recordings if necessary (default is in config file)
-5. Click Start Recording button and wait for some seconds (Recorded IQ files size are displayed in the right window)
-6. Click Stop Recording button when you consider file size are enough for TDoA runs (ideally, more than 200KB)
+5. Click Start Recording button
+6. Click Stop Recording button when the file sizes are at least 300 kB each (Recorded IQ files size are displayed in the right window)
 7. All IQ recordings will be automatically saved in a new subdirectory of TDoA/iq/ and directory window will pop-up
 8. Now use compute_ultimate.py script to run TDoA processes
 
