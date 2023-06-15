@@ -52,7 +52,7 @@ The default trigger word for Sorcerer is "[NORMAL MODE]", it will detected any 2
 
 Now when 2G ALE waveform is detected in Sorcerer, directTDoA will automatically start recording on selected nodes for your choosed duration. Then the IQ files will be saved and a file containing (full or partial) 2G ALE IDs with "CALL/CLOSING/SOUNDING" details will be created in same dir in order to keep a trace of what has been recorded.
 
-> Important note: Sorcerer TCP server is **only listening to localhost/127.0.0.1**, that means you'll be unable to connect to a computer running the decoding software from **another LAN/WAN machine** unless you do some network port forwarding. On the Windows machine I use to run Sorcerer software I'm using **trivial_portforward** micro-software to do this stuff - download it here: http://81.93.247.141/~linkz/directTDoA/trivial_portforward.exe
+> Important note: Sorcerer TCP server is **only listening to localhost/127.0.0.1**, that means you'll be unable to connect to a computer running the decoding software from **another LAN/WAN machine** unless you do some network port forwarding. On the Windows machine I use to run Sorcerer software I'm using **trivial_portforward** micro-software to do this stuff - download it here: http://linkz.ddns.net/share/trivial_portforward.exe
 
 usage: `trivial_portforward.exe outside-port 127.0.0.1 sorcerer-TCP-server-port` on the machine running Sorcerer
 
